@@ -323,7 +323,7 @@ The script also verifies that the planned workload falls within the required 30â
 
 Clone the repository:
 
-git clone <repository-url>
+git clone https://github.com/anshuldeepbajpai-dhoni/yuva-intern-week1-data-science-project
 
 Navigate into the project directory:
 
